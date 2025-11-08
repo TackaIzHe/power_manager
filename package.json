@@ -1,0 +1,40 @@
+{
+  "name": "powermanager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/main.js",
+  "scripts": {
+    "build": "electron-builder",
+    "start": "electron src/main.js"
+  },
+  "build": {
+    "appId": "com.example.myapp",
+    "productName": "powermanager",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/*",
+      "src/static/*",
+      "!node_modules/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^39.1.1",
+    "electron-builder": "^26.0.12"
+  }
+}

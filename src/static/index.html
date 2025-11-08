@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<body style="pointer-events: none;">
+    <h1 style="color: rgba(255,255,255,0.4); pointer-events: none;" id="power"></h1>
+    <script>
+        let h1 = document.getElementById('power')
+        const timer = () => {
+            window.electronAPI.timer();
+            window.electronAPI.sendProcent((e,d)=>{
+                h1.textContent = d;
+            })
+        }
+        timer()
+        setInterval(timer, 60000)
+
+    </script>
+</body>
+</html>
